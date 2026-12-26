@@ -30,6 +30,7 @@ one the name below.
 |---|---|---|
 | [Scenes model](https://huggingface.co/hustvl/Moebius/resolve/cd01f47fb648219d3fa605806c5ce00b713faa5e/ft_places2/diffusion_pytorch_model.bin?download=true) | `moebius\scenes.bin` | 905 MB |
 | [Faces model](https://huggingface.co/hustvl/Moebius/resolve/cd01f47fb648219d3fa605806c5ce00b713faa5e/ft_celebahq/diffusion_pytorch_model.bin?download=true) | `moebius\faces.bin` | 905 MB |
+| [Faces model, FFHQ (optional)](https://huggingface.co/hustvl/Moebius/resolve/cd01f47fb648219d3fa605806c5ce00b713faa5e/ft_ffhq/diffusion_pytorch_model.bin?download=true) | `moebius\faces_ffhq.bin` | 905 MB |
 | [VAE](https://huggingface.co/hustvl/PixelHacker/resolve/012fd343158936a265b8a0ee38a791a7a2841f45/vae/diffusion_pytorch_model.bin?download=true) | `moebius\vae\diffusion_pytorch_model.bin` | 167 MB |
 | [VAE config](https://huggingface.co/hustvl/PixelHacker/resolve/012fd343158936a265b8a0ee38a791a7a2841f45/vae/config.json?download=true) | `moebius\vae\config.json` | 1 KB |
 
